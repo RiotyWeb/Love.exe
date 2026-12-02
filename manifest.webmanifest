@@ -1,0 +1,14 @@
+{
+  "name": "LOVE.exe | RiotyWeb",
+  "short_name": "LOVE.exe",
+  "description": "El simulador definitivo del destino romántico.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090709",
+  "theme_color": "#090709",
+  "icons": [
+    {"src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
